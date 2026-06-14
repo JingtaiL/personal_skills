@@ -1,0 +1,16 @@
+# Sensitive files
+*.key
+*.pem
+.env
+.config/
+~/.config/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+.idea/
+.vscode/
